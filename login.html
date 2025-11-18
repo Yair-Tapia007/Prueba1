@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoMap | Iniciar Sesión</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="dark-theme auth-page">
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2 class="auth-title">Bienvenido de Nuevo</h2>
+            <p class="auth-subtitle">Accede con tu correo institucional.</p>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="email">Correo Institucional</label>
+                    <input type="email" id="email" name="email" required placeholder="tu-correo@tecnomap.mx">
+                </div>
+                <div class="input-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" name="password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn cta-button full-width">Iniciar Sesión</button>
+            </form>
+            <p class="auth-footer">¿No tienes cuenta? <a href="register.html">Regístrate aquí</a>.</p>
+        </div>
+    </div>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

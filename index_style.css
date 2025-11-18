@@ -1,0 +1,423 @@
+:root{
+    --bg-dark: #0e1113;
+    --panel-dark: #17191b;
+    --card-bg: #1f2426;
+    --accent-blue: #0b5f8a;
+    --accent-green: #2aa26b;
+    --muted: #9aa3a6;
+    --text: #e6eef0;
+    --radius: 12px;
+    --space-sm: 8px;
+    --space-md: 18px;
+    --space-lg: 32px;
+    --max-width: 1200px;
+    --shadow-lg: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background:var(--bg-dark);
+    color:var(--text);
+    line-height:1.5;
+    overflow-x:hidden; /* evita scroll horizontal global */
+    overscroll-behavior-x:none; /* previene navegación horizontal por gestos */
+}
+
+/* CAMBIO SOLICITADO: Eliminar subrayado de todos los enlaces */
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+#main-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 20px;
+    background:var(--panel-dark);
+    position:sticky;
+    top:0;
+    z-index:40;
+    border-bottom:1px solid rgba(255,255,255,0.03);
+    backdrop-filter: blur(4px);
+}
+
+.logo-container{display:flex;align-items:center;gap:14px}
+.logo-primary,.logo-secondary{height:48px}
+.logo-separator{width:1px;height:36px;background:rgba(255,255,255,0.06)}
+
+#main-header nav a{margin-left:12px;padding:8px 12px;border-radius:8px;color:var(--muted);font-weight:600}
+#main-header nav a.active{background:rgba(255,255,255,0.05);color:var(--text)}
+.btn{cursor:pointer;border:none;border-radius:8px;padding:8px 14px;font-weight:700}
+.primary-action{background:var(--accent-blue);color:#fff}
+.secondary-action{background:transparent;color:var(--accent-green);border:1px solid rgba(42,162,107,0.12)}
+
+/* ---------------- CARRUSEL ---------------- */
+
+.carousel-viewport{
+    padding:24px 0 6px;
+    background:linear-gradient(180deg, rgba(11,95,138,0.05), transparent);
+    margin-bottom:18px;
+    width:100%;
+    overflow:hidden; /* oculta todo lo que quede fuera */
+}
+
+.carousel{
+    position:relative;
+    max-width:var(--max-width);
+    margin:0 auto;
+    width:100%;
+    overflow:hidden; /* crítico: impide ver slides fuera del viewport */
+    padding:0;
+}
+
+.carousel-track{
+    display:flex;
+    transition:transform 450ms cubic-bezier(.22,.9,.17,1);
+    will-change:transform;
+    gap:0; /* sin gap para que no haya scroll horizontal */
+    padding:0;
+}
+
+/* TARJETA: ocupa 100% del ancho del contenedor del carrusel */
+.news-card{
+    width:100%;
+    min-width:100%;
+    max-width:100%;
+    height:82vh; /* ocupa gran parte de la pantalla */
+    border-radius:14px;
+    position:relative;
+    overflow:hidden;
+    flex:0 0 100%; /* fuerza un solo slide visible */
+    box-shadow:var(--shadow-lg);
+    background:black;
+    margin:0;
+}
+
+.card-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center top; /* evita desbordes extra */
+    filter:brightness(0.65);
+    display:block;
+}
+
+.card-overlay{
+    position:absolute;
+    left:24px;
+    bottom:18px;
+    right:24px;
+    padding:18px;
+    border-radius:10px;
+    backdrop-filter: blur(2px);
+    background:rgba(0,0,0,0.45);
+}
+
+.card-overlay h3{font-size:1.6rem;margin-bottom:8px;color:var(--accent-green)}
+.card-overlay p{font-size:1rem;color:var(--text);margin-bottom:8px;opacity:0.95}
+.card-overlay time{color:var(--muted)}
+
+/* BOTONES */
+.carousel-btn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:30;
+    width:48px;
+    height:48px;
+    border-radius:12px;
+    background:rgba(0,0,0,0.5);
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+}
+.carousel-btn.prev{left:12px}
+.carousel-btn.next{right:12px}
+.carousel-btn:hover{background:rgba(11,95,138,0.9);color:#fff}
+
+/* INDICADORES */
+.carousel-indicators{
+    margin-top:12px;
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+.indicator{
+    width:12px;height:12px;border-radius:999px;background:rgba(255,255,255,0.12);border:none;cursor:pointer;
+}
+.indicator.active{background:var(--accent-green)}
+
+/* HERO */
+.hero-brief{display:flex;align-items:center;justify-content:space-between;gap:40px;padding:40px 20px;margin-top:6px}
+.hero-content{flex:1}
+.title-large{font-size:2.4rem;margin-bottom:10px}
+.subtitle{color:var(--muted);margin-bottom:18px}
+.cta-button{background:var(--accent-green);color:black;padding:12px 20px;border-radius:10px}
+.hero-image-placeholder{flex:1;height:260px;border-radius:12px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.hero-image-placeholder img{width:100%;height:100%;object-fit:cover}
+
+/* FEATURES */
+#features{padding:36px 0}
+.section-title{text-align:center;font-size:1.5rem;color:var(--accent-green);margin-bottom:18px}
+.three-columns{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature-card{padding:20px;background:rgba(255,255,255,0.03);box-shadow:var(--shadow-lg);border-radius:12px}
+.feature-card h4{color:var(--accent-blue);margin-top:10px}
+.icon-img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+
+/* NUEVOS ESTILOS: Historia ITC (Añadido en la respuesta anterior) */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.history-section {
+    padding: 40px 20px;
+    background: var(--panel-dark);
+    border-radius: var(--radius);
+    margin: 40px auto;
+    box-shadow: var(--shadow-lg);
+}
+
+/* NUEVOS ESTILOS para imagen y layout */
+.history-content-wrapper {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start; /* Alinea los ítems en la parte superior */
+}
+
+.history-image-container {
+    flex: 0 0 40%; /* La imagen ocupa el 40% del espacio */
+    max-width: 40%;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.history-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.history-content {
+    flex: 1; /* El texto ocupa el 60% restante */
+}
+
+.history-content p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+.history-content p:first-of-type {
+    color: var(--text);
+}
+
+/* FOOTER MEJORADO */
+#main-footer {
+    background: var(--bg-dark); /* Color oscuro del background */
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 40px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px 30px;
+    text-align: left;
+}
+
+.footer-column h4 {
+    color: var(--accent-green);
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+    color: var(--muted);
+    transition: color 0.2s;
+}
+
+.footer-column ul li a:hover {
+    color: var(--text);
+}
+
+.footer-column p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.footer-logo {
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-style: italic;
+    color: var(--accent-blue) !important;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px 20px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    background: var(--panel-dark);
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px){
+    .news-card{height:70vh}
+    .hero-brief{flex-direction:column;text-align:center}
+    .hero-image-placeholder{height:200px}
+    .footer-container{grid-template-columns: 1fr;}
+    .footer-column { text-align: center; }
+    .footer-column h4 { margin-top: 20px; }
+
+    /* RESPONSIVE para la sección de historia */
+    .history-content-wrapper {
+        flex-direction: column;
+    }
+    .history-image-container {
+        flex: none; /* Desactiva el flex para que ocupe todo el ancho */
+        max-width: 100%;
+        margin-bottom: 20px; /* Espacio después de la imagen */
+    }
+}
+
+@media (max-width: 700px){
+    #main-header nav a{display:none}
+    .news-card{height:56vh}
+    .carousel-btn{width:40px;height:40px}
+    .three-columns{grid-template-columns:1fr}
+}
+
+/* =============================
+      MENÚ CORREGIDO
+============================= */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+.menu.right {
+    margin-left: auto;
+}
+
+/* DROPDOWNS - solo desktop */
+.dropdown {
+    position: relative;
+}
+
+.dropdown > a {
+    cursor: pointer;
+}
+
+/* MENÚ OCULTO */
+.dropdown-menu {
+    position: absolute;
+    top: 42px;
+    left: 0;
+    min-width: 200px;
+    background: rgba(20,20,20,0.98);
+    border-radius: 12px;
+    padding: 6px 0;
+    list-style: none;
+    display: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+    z-index: 999;
+}
+
+/* Mostrar con hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Items */
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 14px;
+    font-size: 0.92rem;
+    color: var(--muted);
+    transition: 0.2s;
+}
+
+.dropdown-menu li a:hover {
+    background: rgba(255,255,255,0.08);
+    color: var(--text);
+}
+
+/* ======= RESPONSIVE ======= */
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text);
+    font-size: 28px;
+}
+
+@media (max-width: 900px) {
+    .hamburger { display: block; }
+
+    .menu.left,
+    .menu.right {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: var(--panel-dark);
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    nav.open .menu.left,
+    nav.open .menu.right {
+        display: flex;
+    }
+
+    /* dropdowns móviles */
+    .dropdown:hover .dropdown-menu {
+        display: none;
+    }
+
+    .dropdown.open .dropdown-menu {
+        display: block;
+        position: static;
+        box-shadow: none;
+        background: transparent;
+        padding-left: 20px;
+    }
+}

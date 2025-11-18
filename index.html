@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>TecnoMap | Localizando tu futuro</title>
+    <link rel="stylesheet" href="/assets/css/index_style.css">
+    <link rel="shortcut icon" href="/assets/images/icon_logo.png" type="image/x-icon">
+</head>
+<body class="dark-theme">
+    <header id="main-header">
+    <div class="logo">
+        <div class="logo-container">
+            <img src="/assets/images/itc_logo.png" alt="Logo ITC" class="logo-primary">
+            <div class="logo-separator" aria-hidden="true"></div>
+            <img src="/assets/images/logo.png" alt="Logo TecnoMap" class="logo-secondary">
+        </div>
+    </div>
+
+    <nav class="navbar">
+    <ul class="menu left">
+        <li><a href="index.html" class="active">Inicio</a></li>
+
+        <li class="dropdown">
+            <a href="#">Institución ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Historia</a></li>
+                <li><a href="#">Misión y Visión</a></li>
+                <li><a href="#">Directorio</a></li>
+                <li><a href="#">Normatividad</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Oferta Educativa ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Ingeniería en Sistemas Computacionales</a></li>
+                <li><a href="#">Ingeniería Industrial</a></li>
+                <li><a href="#">Ingeniería Electrónica</a></li>
+                <li><a href="#">Administración</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Estudiantes ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Servicios Escolares</a></li>
+                <li><a href="#">Residencias Profesionales</a></li>
+                <li><a href="#">Biblioteca</a></li>
+                <li><a href="#">Actividades Deportivas</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Noticias ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Comunicados</a></li>
+                <li><a href="#">Eventos</a></li>
+                <li><a href="#">Convocatorias</a></li>
+            </ul>
+        </li>
+    </ul>
+
+    <ul class="menu right">
+        <li><a href="login.html" class="btn primary-action">Iniciar Sesión</a></li>
+        <li><a href="register.html" class="btn secondary-action">Registrarse</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger-btn">☰</button>
+</nav>
+
+</header>
+
+
+    <main>
+        <section id="news-carousel" class="carousel-viewport">
+            <div class="carousel">
+                <button class="carousel-btn prev" aria-label="Anterior">&lt;</button>
+
+                <div class="carousel-track" aria-live="polite">
+                    <article class="news-card" data-date="2025-11-10">
+                        <img src="/assets/images/hackathon.jpg" alt="Hackathon 2025" class="card-image">
+                        <div class="card-overlay">
+                            <h3>Hackathon ITC 2025</h3>
+                            <p>Participantes desarrollaron soluciones innovadoras en el Hackathon realizado el 10 al 12 de noviembre.</p>
+                            <time datetime="2025-11-10">10 de noviembre, 2025</time>
+                        </div>
+                    </article>
+
+                    <article class="news-card" data-date="2025-10-01">
+                        <img src="/assets/images/innovatec_2025.jpg" alt="Nueva función de mapas" class="card-image">
+                        <div class="card-overlay">
+                            <h3>InnovaTecNM 2025 etapa regional</h3>
+                            <p>El pasado 09 de septiembre llevó a cabo el InnovaTecNM 2025, etapa regional, en el Instituto Tecnológico de Zacatepec.</p>
+                            <time datetime="2025-09-09">09 de septiembre, 2025</time>
+                        </div>
+                    </article>
+
+                    <article class="news-card" data-date="2025-09-20">
+                        <img src="/assets/images/evaluacion_docente.jpg" alt="Actualización de horarios" class="card-image">
+                        <div class="card-overlay">
+                            <h3>Evaluación docente</h3>
+                            <p>Realiza tu evaluación docente del 10 al 17 se noviembre.</p>
+                            <time datetime="2025-11-10">10 de noviembre, 2025</time>
+                        </div>
+                    </article>
+
+                    <article class="news-card" data-date="2025-08-15">
+                        <img src="/assets/images/basquetbol.jpg" alt="Comunidad estudiantil" class="card-image">
+                        <div class="card-overlay">
+                            <h3>Resultados del Cuadrangular de Basquetbol</h3>
+                            <p>El Instituto Tecnológico de Cuautla participó en el cuadrangular de basquetbol, contando con la representación de sus equipos varonil y femenil.</p>
+                            <time datetime="2025-11-15">15 de noviembre, 2025</time>
+                        </div>
+                    </article>
+
+                    <article class="news-card" data-date="2025-07-10">
+                        <img src="/assets/images/titulos.jpg" alt="Lanzamiento piloto" class="card-image">
+                        <div class="card-overlay">
+                            <h3>Entrega de Títulos Profesionales</h3>
+                            <p>El Instituto Tecnológico de Cuautla celebró con orgullo la ceremonia de entrega de títulos profesionales.</p>
+                            <time datetime="2025--15">10 de noviembre, 2025</time>
+                        </div>
+                    </article>
+                </div>
+
+                <button class="carousel-btn next" aria-label="Siguiente">&gt;</button>
+            </div>
+
+            <div class="carousel-indicators" role="tablist" aria-label="Indicadores de noticias">
+                <button class="indicator active" data-slide="0" aria-label="Noticia 1"></button>
+                <button class="indicator" data-slide="1" aria-label="Noticia 2"></button>
+                <button class="indicator" data-slide="2" aria-label="Noticia 3"></button>
+                <button class="indicator" data-slide="3" aria-label="Noticia 4"></button>
+                <button class="indicator" data-slide="4" aria-label="Noticia 5"></button>
+            </div>
+        </section>
+
+        <section id="hero" class="container hero-brief">
+            <div class="hero-content">
+                <h2 class="title-large">El campus a tu alcance</h2>
+                <p class="subtitle">
+                    TecnoMap es la herramienta esencial para estudiantes y personal del 
+                    Instituto Tecnológico de Cuautla. Encuentra aulas, consulta horarios 
+                    y mantente informado al instante.
+                </p>
+                <a href="login.html" class="btn large cta-button">Explorar TecnoMap</a>
+            </div>
+
+            <div class="hero-image-placeholder">
+                <img src="/assets/images/itc.JPG" alt="Imagen del campus">
+            </div>
+        </section>
+
+        <section id="features" class="container three-columns">
+            <div class="feature-card">
+                <img src="/assets/images/mapa.jpg" alt="Icono mapa" class="icon-img">
+                <h4>Mapa Interactivo</h4>
+                <p>Localiza rápidamente cualquier espacio con precisión en tiempo real.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="/assets/images/horarios.jpg" alt="Icono horarios" class="icon-img">
+                <h4>Consulta de Horarios</h4>
+                <p>Verifica disponibilidad de salones y organiza tu tiempo académico.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="/assets/images/noticias.jpg" alt="Icono noticias" class="icon-img">
+                <h4>Noticias Institucionales</h4>
+                <p>Recibe comunicados y avisos importantes al instante.</p>
+            </div>
+        </section>
+
+        <section id="itc-history" class="container history-section">
+            <h2 class="section-title">Instituto Tecnológico de Cuautla</h2>
+            <div class="history-content-wrapper"> <div class="history-image-container">
+                    <img src="/assets/images/itc_historia.JPG" alt="Imagen de la fachada histórica del ITC" class="history-img">
+                </div>
+                <div class="history-content">
+                    <p>El Instituto Tecnológico de Cuautla (ITC) fue fundado el 21 de septiembre de 1993, iniciando sus actividades académicas con una oferta de tres carreras: Ingeniería Industrial, Ingeniería Electrónica y Licenciatura en Informática.</p>
+                    <p>A lo largo de los años, el ITC se ha consolidado como una institución de educación superior clave en la región oriente del estado de Morelos, enfocada en la formación de profesionales altamente competentes en áreas de tecnología e ingeniería. Su misión es contribuir al desarrollo sostenible del país a través de la educación tecnológica de excelencia.</p>
+                    <p>Actualmente, forma parte del Tecnológico Nacional de México (TecNM) y ofrece una amplia gama de programas educativos de licenciatura y posgrado, adaptándose a las necesidades del sector productivo y social.</p>
+                </div>
+            </div>
+        </section>
+        </main>
+
+    <footer id="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <img src="/assets/images/itc_logo.png" alt="Logo ITC" class="footer-logo">
+                <p class="tagline">Localizando tu futuro</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#">Mapa Interactivo</a></li>
+                    <li><a href="#">Oferta Educativa</a></li>
+                    <li><a href="#">Avisos y Noticias</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contacto</h4>
+                <p>Av. Tecnológico s/n, Col. Gabriel Tepepa, C.P. 62744, Cuautla, Morelos.</p>
+                <p>Teléfono: (735) 352-3300</p>
+                <p>Email: <a href="mailto:info@cuautla.tecnm.mx">info@cuautla.tecnm.mx</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TecnoMap | Instituto Tecnológico de Cuautla - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

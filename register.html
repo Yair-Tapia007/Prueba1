@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoMap | Registro de Usuario</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="dark-theme auth-page">
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2 class="auth-title">Crea tu Cuenta</h2>
+            <p class="auth-subtitle">Necesitamos tu información institucional.</p>
+            <form id="registerForm">
+                <div class="input-group">
+                    <label for="name">Nombre Completo</label>
+                    <input type="text" id="name" name="name" required placeholder="Nombre Apellido">
+                </div>
+                <div class="input-group">
+                    <label for="instEmail">Correo Institucional</label>
+                    <input type="email" id="instEmail" name="instEmail" required placeholder="tu-correo@tecnomap.mx">
+                </div>
+                <div class="input-group">
+                    <label for="userType">Rol</label>
+                    <select id="userType" name="userType" required>
+                        <option value="">Selecciona tu rol</option>
+                        <option value="Estudiante">Estudiante</option>
+                        <option value="Profesor">Profesor</option>
+                        <option value="Administrador">Administrador</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="regPassword">Contraseña</label>
+                    <input type="password" id="regPassword" name="regPassword" required placeholder="Crea tu clave">
+                </div>
+                <button type="submit" class="btn cta-button full-width">Registrarse</button>
+            </form>
+            <p class="auth-footer">¿Ya tienes cuenta? <a href="login.html">Inicia Sesión</a>.</p>
+        </div>
+    </div>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>
